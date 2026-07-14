@@ -1,6 +1,6 @@
 import Resume from "../models/Resume.js";
 import { extractTextFromPDF, extractSkillsBasic } from "../utils/pdfParser.js";
-import { askGeminiForJSON } from "../config/gemini.js";
+import { askGeminiForJSON } from "../config/ai.js";
 
 export const uploadResume = async (req, res) => {
   try {

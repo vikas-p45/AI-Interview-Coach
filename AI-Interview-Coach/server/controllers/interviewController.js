@@ -2,7 +2,7 @@ import Interview from "../models/Interview.js";
 import Question from "../models/Question.js";
 import Resume from "../models/Resume.js";
 import Result from "../models/Result.js";
-import { askGeminiForJSON } from "../config/gemini.js";
+import { askGeminiForJSON } from "../config/ai.js";
 
 // POST /api/interview/generate/questions
 export const generateQuestions = async (req, res) => {
